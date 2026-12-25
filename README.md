@@ -2,8 +2,6 @@
 
 I'm a Computer and Communications Engineering student at the American University of Beirut, graduating in June 2027. I focus on software testing and UI/UX: checking that software works, and that it's clear and easy to use.
 
-**Looking for:** software testing and UI/UX roles from summer 2027.
-
 ## Featured projects
 
 | Project | What it is | My part |
